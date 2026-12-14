@@ -1,0 +1,14 @@
+# Instruções permanentes — JurisCalc RO
+
+Leia `PROJETO.md` antes de desenvolver. Idealizador: Wilson Ribeiro, advogado. Responda em português brasileiro, explique decisões e comandos de forma acessível. O objetivo é uma calculadora judicial pública gratuita, independente, funcionalmente semelhante à antiga ferramenta do TJRO.
+
+## Regras de trabalho
+- Não trate sugestões técnicas como decisões irreversíveis. Registre escolhas, dúvidas e mudanças em documentação versionada; consulte o idealizador antes de publicação, despesas, mudança relevante de escopo ou critérios jurídicos incertos.
+- Comece auditando `prototipo/index.html`: referência experimental, não código de produção. Preserve o original. Proponha arquitetura e plano incremental, depois implemente e teste etapas pequenas. Use Git; mantenha README com comandos de instalação, teste e publicação. Nunca comite segredos, chaves de recuperação ou dados reais de processos.
+- Interface pt-BR, responsiva, acessível, mesma aplicação web/PWA no computador e celular. DataGrid editável como interface principal para lançamentos; não substitua por formulário por item. Priorize fluxo semelhante ao TJRO e simplicidade.
+- Motor matemático independente da interface, aritmética decimal exata, testes automatizados, parâmetros e fontes rastreáveis. Não invente índices, não extrapole série ausente, não presuma equivalência entre tabelas de tribunais. Diferencie datas, juros, correção e bases de incidência. Não publique resultado como validado sem testes e aprovação jurídica.
+- Não fixe indiscriminadamente juros de 1% ao mês, SELIC cumulada com correção, ou multas/honorários automáticos. Título executivo e regime aplicável governam parâmetros. Trate transições legais explicitamente. Abatimentos cronológicos e depósitos precisam de regras distintas.
+- Cálculos recuperáveis: versões imutáveis; nova atualização gera novo código. Identificador público separado de segredo privado de recuperação. Não exponha dados pessoais ou chave privada no PDF público. Valide e limite entradas, proteja contra enumeração, abuse rate limiting, XSS, vazamento e perda de dados. Cópia JSON portátil; salvamento remoto opcional e com transparência. Sem segredos no cliente.
+- Consulta processual somente por interfaces autorizadas; DataJud público não traz nomes de partes/advogados. Nunca contorne CAPTCHA/autenticação. Permita edição manual e importação local da capa do PJe. Minimize dados armazenados; sem documentos integrais no servidor por padrão.
+- Sem brasão, marca ou aparência de serviço oficial do TJRO. Sem publicação de dados reais em exemplos, repositórios ou testes. Verifique licença de bibliotecas e fontes antes de redistribuir.
+- Antes de concluir cada etapa: execute testes, descreva o que funciona, o que falta e como reproduzir. Não simule funcionalidades como se fossem reais. Publicação apenas após validação e autorização do idealizador.

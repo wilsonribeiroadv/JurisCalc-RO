@@ -1,0 +1,7 @@
+/.tools/
+/MinGit-*.zip
+/PortableGit-*.7z.exe
+/node_modules/
+.env
+.env.*
+JCRO-*.json
